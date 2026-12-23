@@ -1,5 +1,6 @@
 # Mahalakshmi D Portfolio (React + Vite)
 
+live link: https://mahalakshmi-portfolio-yiqi.onrender.com
 ## Run on Windows
 1. Install the LTS version of Node.js from https://nodejs.org (keep the default options).
 2. Unzip, then in VS Code choose File > Open Folder and pick the folder that contains `package.json`.
